@@ -1,373 +1,866 @@
 <!DOCTYPE HTML>
 <!--
-	Stellar by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+    EskoDSK
+    Built on the Stellar template by HTML5 UP
+    html5up.net | @ajlkn
+    Free for personal and commercial use under the CCA 3.0 license
 -->
 <html>
-	<head>
-		<title>Eskodsk AI</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<style>
-			.statistics.value-list li {
-				display: flex;
-				flex-direction: column;
-				align-items: center;
-				justify-content: center;
-				gap: 0.5rem;
-			}
+<head>
+    <title>EskoDSK | Your Digital Employee</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 
-			.statistics.value-list li .icon {
-				display: block;
-				margin: 0 auto;
-			}
+    <link rel="stylesheet" href="assets/css/main.css" />
 
-			.statistics.value-list li strong,
-			.statistics.value-list li b {
-				font-size: 1rem;
-				line-height: 1.4;
-				font-weight: 600;
-				letter-spacing: 0;
-				max-width: 20ch;
-				margin: 0 auto;
-			}
+    <style>
+        .statistics.value-list li {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
 
-			@media screen and (max-width: 736px) {
-				.statistics.value-list li strong,
-				.statistics.value-list li b {
-					font-size: 1rem;
-				}
-			}
-		</style>
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+        .statistics.value-list li .icon {
+            display: block;
+            margin: 0 auto;
+        }
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+        .statistics.value-list li strong {
+            font-size: 1rem;
+            line-height: 1.4;
+            font-weight: 600;
+            letter-spacing: 0;
+            max-width: 20ch;
+            margin: 0 auto;
+        }
 
-				<!-- Header -->
-<header id="header" class="alt">
-    <span class="logo"><img src="images/logo.png" alt="" /></span>
-    <h1>EskoDSK</h1>
-    <p>The Digital Employee for Small Businesses<br />
-       Simple. Personal. Always Learning.
-    </p>
-</header>
+        .workflow {
+            margin: 2rem 0;
+        }
 
-<!-- Nav -->
-<nav id="nav">
-    <ul>
-        <li><a href="#intro" class="active">Meet Avery</a></li>
-        <li><a href="#first">Why EskoDSK?</a></li>
-        <li><a href="#second">What Makes It Different?</a></li>
-        <li><a href="#cta">Get Started</a></li>
-        <li><a href="founding-partners-program.html">Founding Partners Program</a></li>
-        <li><a href="business-development-program.html">Business Development Program</a></li>
-    </ul>
-</nav>
+        .workflow-step {
+            text-align: center;
+        }
 
-<!-- Main -->
-<div id="main">
+        .workflow-step .number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 3rem;
+            height: 3rem;
+            border-radius: 50%;
+            background: #1d3f7a;
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
 
-    <!-- Introduction -->
-    <section id="intro" class="main">
-        <div class="spotlight">
-            <div class="content">
-                <header class="major">
-                    <h2>Meet Avery, Your Digital Employee</h2>
-                </header>
+        .workflow-step p {
+            margin-bottom: 0;
+        }
 
-                <p>
-                    EskoDSK gives small businesses something traditional software can't:
-                    a Digital Employee that can communicate with customers, answer questions,
-                    organize requests, assist with daily tasks, and help keep the business moving.
-                </p>
+        .example-box {
+            text-align: left;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
 
-                <p>
-                    Avery is the first Digital Employee built on the EskoDSK platform.
-                    You don't need to learn complicated software, build complicated workflows,
-                    or become a technology expert. Just talk to Avery like you would talk to a
-                    member of your team.
-                </p>
+        .example-box .flow-line {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            margin: 1.5rem 0;
+            font-weight: 600;
+        }
 
-                <p>
-                    And Avery doesn't stay the same. The longer your business works with its
-                    Digital Employee, the more familiar it becomes with your customers,
-                    services, workflows, and preferences. As the technology behind EskoDSK
-                    continues to improve, your Digital Employee becomes more capable too.
-                </p>
+        .example-box .flow-line span {
+            padding: 0.65rem 1rem;
+            border: 1px solid rgba(29, 63, 122, 0.25);
+            border-radius: 0.4rem;
+        }
 
-                <ul class="actions">
-                    <li><a href="book-demo.html" class="button primary">Book a Free Demo</a></li>
-                </ul>
+        .placeholder-image {
+            margin: 1rem auto;
+            text-align: center;
+        }
+
+        .placeholder-image h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .placeholder-image p {
+            margin-bottom: 1.5rem;
+        }
+
+        .service-list {
+            text-align: left;
+        }
+
+        .service-list li {
+            margin-bottom: 1rem;
+        }
+
+        .service-list h3 {
+            margin-bottom: 0.35rem;
+        }
+
+        .service-list p {
+            margin-bottom: 0;
+        }
+
+        .closing-message {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        @media screen and (max-width: 736px) {
+            .example-box .flow-line {
+                flex-direction: column;
+            }
+
+            .example-box .flow-line .arrow {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+
+    <noscript>
+        <link rel="stylesheet" href="assets/css/noscript.css" />
+    </noscript>
+</head>
+
+<body class="is-preload">
+
+<div id="wrapper">
+
+    <!-- HEADER -->
+    <header id="header" class="alt">
+
+        <span class="logo">
+            <img src="images/logo.png" alt="EskoDSK" />
+        </span>
+
+        <h1>EskoDSK</h1>
+
+        <p>
+            Your Business's Digital Employee<br />
+            <strong>Give repetitive work a place to go.</strong>
+        </p>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+    <nav id="nav">
+
+        <ul>
+
+            <li>
+                <a href="#intro" class="active">
+                    What It Does
+                </a>
+            </li>
+
+            <li>
+                <a href="#workflow">
+                    How It Works
+                </a>
+            </li>
+
+            <li>
+                <a href="#example">
+                    See It in Action
+                </a>
+            </li>
+
+            <li>
+                <a href="#cta">
+                    Get Started
+                </a>
+            </li>
+
+            <li>
+                <a href="founding-partners-program.html">
+                    Founding Partners
+                </a>
+            </li>
+
+            <li>
+                <a href="business-development-program.html">
+                    Business Development
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- MAIN -->
+    <div id="main">
+
+
+        <!-- INTRO -->
+        <section id="intro" class="main">
+
+            <div class="spotlight">
+
+                <div class="content">
+
+                    <header class="major">
+
+                        <h2>
+                            Give Your Business a Digital Employee.
+                        </h2>
+
+                    </header>
+
+                    <p>
+                        EskoDSK builds digital employees around the actual work
+                        your business needs done.
+                    </p>
+
+                    <p>
+                        Instead of giving customers another dashboard to figure out,
+                        your Digital Employee can interact with them, collect the
+                        information you need, guide them through your process,
+                        and hand the finished request to your team.
+                    </p>
+
+                    <p>
+                        <strong>
+                            You define the job. We build the employee around it.
+                        </strong>
+                    </p>
+
+                    <ul class="actions">
+
+                        <li>
+                            <a href="book-demo.html" class="button primary">
+                                See What It Could Do for My Business
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <span class="image">
+
+                    <img
+                        src="images/pic01.png"
+                        alt="EskoDSK Digital Employee"
+                    />
+
+                </span>
+
             </div>
 
-            <span class="image"><img src="images/pic01.png" alt="" /></span>
-        </div>
-    </section>
+        </section>
 
 
-    <!-- First Section -->
-    <section id="first" class="main special">
-        <header class="major">
-            <h2>Why EskoDSK?</h2>
+        <!-- VALUE -->
+        <section class="main special">
 
-            <p>
-                Technology shouldn't make running a small business harder.
-                It should make it easier.
-            </p>
+            <header class="major">
 
-            <p>
-                EskoDSK is built for business owners who don't want to spend their time
-                learning another complicated software system.
-            </p>
-        </header>
+                <h2>
+                    What Can Your Digital Employee Handle?
+                </h2>
 
-        <p>
-            Instead of giving you another dashboard filled with buttons, settings, and
-            complicated workflows, EskoDSK gives you a Digital Employee you can simply talk to.
-            Ask questions, request help, and tell it what you need in everyday language.
-        </p>
-
-        <ul class="features">
-            <li>
-                <span class="icon major style5 fa-gem"></span>
-                <h3>Beginner Friendly</h3>
                 <p>
-                    No technical experience required. If you can communicate with a person,
-                    you can work with your Digital Employee.
+                    The role is built around your business.
                 </p>
-            </li>
 
-            <li>
-                <span class="icon solid major style1 fa-comments"></span>
-                <h3>No Software to Learn</h3>
-                <p>
-                    Stop learning complicated systems. Talk to your Digital Employee
-                    and let it help you get things done.
-                </p>
-            </li>
-
-            <li>
-                <span class="icon major style3 fa-clock"></span>
-                <h3>Always Available</h3>
-                <p>
-                    Your Digital Employee can help customers and support your business
-                    around the clock.
-                </p>
-            </li>
-
-            <li>
-                <span class="icon solid major style2 fa-cogs"></span>
-                <h3>Built Around You</h3>
-                <p>
-                    Your Digital Employee is customized around your business,
-                    your services, your customers, and the way you work.
-                </p>
-            </li>
-
-            <li>
-                <span class="icon solid major style4 fa-rocket"></span>
-                <h3>Gets Better Over Time</h3>
-                <p>
-                    The longer your Digital Employee works with your business,
-                    the more useful and personalized its support can become.
-                </p>
-            </li>
-        </ul>
-    </section>
+            </header>
 
 
-    <!-- Second Section -->
-    <section id="second" class="main special">
-        <header class="major">
-            <h2>What Makes a Digital Employee Different?</h2>
+            <ul class="statistics value-list">
 
-            <p>
-                Traditional software gives you tools.
-                A Digital Employee helps you use them.
-            </p>
-        </header>
+                <li class="style1">
 
-        <ul class="statistics value-list">
-            <li class="style1">
-                <span class="icon solid fa-comments"></span>
-                <strong>Answer customer questions instantly</strong>
-            </li>
+                    <span class="icon solid fa-comments"></span>
 
-            <li class="style2">
-                <span class="icon fa-folder-open"></span>
-                <strong>Guide customers through your services</strong>
-            </li>
+                    <strong>
+                        Talk to customers
+                    </strong>
 
-            <li class="style3">
-                <span class="icon solid fa-signal"></span>
-                <strong>Help organize requests, quotes, appointments, and more</strong>
-            </li>
-
-            <li class="style4">
-                <span class="icon solid fa-laptop"></span>
-                <strong>Handle repetitive business tasks</strong>
-            </li>
-
-            <li class="style5">
-                <span class="icon fa-gem"></span>
-                <strong>Become more valuable as your business grows</strong>
-            </li>
-        </ul>
-
-        <p>
-            <strong>Just Ask.</strong>
-            One of the biggest advantages of EskoDSK is simplicity. Instead of searching
-            through menus or figuring out which feature you need, you can simply ask your
-            Digital Employee what you need help with. It can answer questions, guide you
-            through available services, and help connect different parts of your business.
-        </p>
-
-        <p>
-            <strong>It Learns Your Business.</strong>
-            Your Digital Employee is designed to become increasingly familiar with your
-            business over time. As it gains more information about your services, customers,
-            workflows, and preferences, its ability to provide useful support can grow with it.
-            Improvements in the technology powering EskoDSK also make the entire platform
-            more capable over time.
-        </p>
-
-        <p>
-            <strong>A Growing Storefront of Services.</strong>
-            EskoDSK is being designed with a built-in storefront of business services that
-            can be accessed through your Digital Employee. Instead of buying and learning
-            separate software for every task, businesses will be able to discover and use
-            additional services through the same simple experience.
-        </p>
-
-        <p>
-            <strong>One Experience Across Every EskoDSK Product.</strong>
-            The service storefront will become a core part of every EskoDSK software
-            solution. Whether a business uses a customer portal, business dashboard,
-            scheduling system, communication platform, or another EskoDSK product,
-            the same simple approach will remain at the center: ask your Digital Employee
-            for what you need.
-        </p>
-
-        <p>
-            <strong>Built for Small Businesses.</strong>
-            EskoDSK is designed for entrepreneurs who may not have a technology department,
-            IT staff, or the time to become software experts. Our goal is to make powerful
-            business technology feel as natural as having another capable employee on the team.
-        </p>
-
-        <p>
-            <strong>The Future of EskoDSK.</strong>
-            Avery is only the beginning. EskoDSK's long-term vision is to create an ecosystem
-            of Digital Employees and business services that can support entrepreneurs across
-            industries. As the platform grows, Digital Employees will become capable of
-            handling more tasks, understanding businesses more deeply, and helping owners
-            accomplish more without adding unnecessary complexity.
-        </p>
-    </section>
-
-
-    <!-- Get Started -->
-    <section id="cta" class="main special">
-        <header class="major">
-            <h2>Give Your Business a Digital Employee</h2>
-
-            <p>
-                EskoDSK is officially beginning its journey with its first MVP.
-            </p>
-
-            <p>
-                We're working with early businesses to put Digital Employees into real-world
-                operations, learn from their needs, and continue improving the platform.
-            </p>
-
-            <p>
-                You don't need to be a technology expert. You don't need to learn another
-                complicated software system. Start with a conversation and discover what
-                your Digital Employee can do for your business.
-            </p>
-        </header>
-
-        <footer class="major">
-            <ul class="actions special">
-                <li>
-                    <a href="book-demo.html" class="button primary">
-                        Book Your Free Demo
-                    </a>
                 </li>
 
-                <li>
-                    <a href="generic.html" class="button">
-                        Learn More
-                    </a>
+
+                <li class="style2">
+
+                    <span class="icon solid fa-list"></span>
+
+                    <strong>
+                        Collect information
+                    </strong>
+
                 </li>
 
-                <li>
-                    <a href="founding-partners-program.html" class="button">
-                        Founding Partners Program
-                    </a>
+
+                <li class="style3">
+
+                    <span class="icon solid fa-tasks"></span>
+
+                    <strong>
+                        Guide customers through processes
+                    </strong>
+
                 </li>
 
-                <li>
-                    <a href="business-development-program.html" class="button">
-                        Business Development Program
-                    </a>
+
+                <li class="style4">
+
+                    <span class="icon solid fa-bell"></span>
+
+                    <strong>
+                        Notify your team
+                    </strong>
+
                 </li>
+
+
+                <li class="style5">
+
+                    <span class="icon solid fa-user-check"></span>
+
+                    <strong>
+                        Hand work to a real person
+                    </strong>
+
+                </li>
+
             </ul>
-        </footer>
-    </section>
+
+        </section>
+
+
+        <!-- WORKFLOW -->
+        <section id="workflow" class="main special">
+
+            <header class="major">
+
+                <h2>
+                    How It Works
+                </h2>
+
+                <p>
+                    A simple process that turns customer interaction
+                    into organized business work.
+                </p>
+
+            </header>
+
+
+            <div class="row workflow">
+
+                <div class="col-4 col-12-medium workflow-step">
+
+                    <div class="number">
+                        1
+                    </div>
+
+                    <h3>
+                        Customer Starts
+                    </h3>
+
+                    <p>
+                        A customer enters through your website,
+                        portal, or application.
+                    </p>
+
+                </div>
+
+
+                <div class="col-4 col-12-medium workflow-step">
+
+                    <div class="number">
+                        2
+                    </div>
+
+                    <h3>
+                        Digital Employee Helps
+                    </h3>
+
+                    <p>
+                        It answers questions and guides the customer
+                        through the appropriate process.
+                    </p>
+
+                </div>
+
+
+                <div class="col-4 col-12-medium workflow-step">
+
+                    <div class="number">
+                        3
+                    </div>
+
+                    <h3>
+                        Information Is Collected
+                    </h3>
+
+                    <p>
+                        The Digital Employee gathers the information
+                        your business actually needs.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="row workflow">
+
+                <div class="col-4 col-12-medium workflow-step">
+
+                    <div class="number">
+                        4
+                    </div>
+
+                    <h3>
+                        Work Is Organized
+                    </h3>
+
+                    <p>
+                        The information becomes a request, quote,
+                        appointment, order, or other business task.
+                    </p>
+
+                </div>
+
+
+                <div class="col-4 col-12-medium workflow-step">
+
+                    <div class="number">
+                        5
+                    </div>
+
+                    <h3>
+                        Your Team Is Notified
+                    </h3>
+
+                    <p>
+                        Your business receives the information needed
+                        to take action.
+                    </p>
+
+                </div>
+
+
+                <div class="col-4 col-12-medium workflow-step">
+
+                    <div class="number">
+                        6
+                    </div>
+
+                    <h3>
+                        Business Takes Over
+                    </h3>
+
+                    <p>
+                        When a person needs to step in, they receive
+                        the organized information instead of starting over.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PORTAL IMAGE -->
+        <section class="main">
+
+            <div class="placeholder-image">
+
+                <h3>
+                    Your Business's New Digital Front Desk
+                </h3>
+
+                <p>
+                    A client portal can become the place where your
+                    Digital Employee interacts with customers and organizes
+                    their requests before your team takes over.
+                </p>
+
+                <img
+                    src="images/main.png"
+                    alt="EskoDSK client portal and service workflow"
+                    style="max-width:100%; height:auto; display:block; margin:0 auto;"
+                />
+
+            </div>
+
+        </section>
+
+
+        <!-- CAPABILITIES -->
+        <section class="main special">
+
+            <header class="major">
+
+                <h2>
+                    Built Around the Work You Already Do
+                </h2>
+
+                <p>
+                    EskoDSK can be designed around specific business processes
+                    instead of forcing your business into a generic system.
+                </p>
+
+            </header>
+
+
+            <div class="row service-list">
+
+                <div class="col-6 col-12-medium">
+
+                    <h3>
+                        <span class="icon solid fa-user"></span>
+                        Customer Service
+                    </h3>
+
+                    <p>
+                        Answer common questions and help customers
+                        understand your services.
+                    </p>
+
+                </div>
+
+
+                <div class="col-6 col-12-medium">
+
+                    <h3>
+                        <span class="icon solid fa-file-alt"></span>
+                        Quotes & Estimates
+                    </h3>
+
+                    <p>
+                        Collect the information required to prepare
+                        a quote or estimate.
+                    </p>
+
+                </div>
+
+
+                <div class="col-6 col-12-medium">
+
+                    <h3>
+                        <span class="icon solid fa-calendar"></span>
+                        Appointments
+                    </h3>
+
+                    <p>
+                        Guide customers through appointment requests
+                        and collect the required details.
+                    </p>
+
+                </div>
+
+
+                <div class="col-6 col-12-medium">
+
+                    <h3>
+                        <span class="icon solid fa-shopping-cart"></span>
+                        Orders & Requests
+                    </h3>
+
+                    <p>
+                        Give customers a structured way to request
+                        your products or services.
+                    </p>
+
+                </div>
+
+
+                <div class="col-6 col-12-medium">
+
+                    <h3>
+                        <span class="icon solid fa-folder-open"></span>
+                        Information Collection
+                    </h3>
+
+                    <p>
+                        Replace scattered messages and incomplete forms
+                        with a guided process.
+                    </p>
+
+                </div>
+
+
+                <div class="col-6 col-12-medium">
+
+                    <h3>
+                        <span class="icon solid fa-cogs"></span>
+                        Repetitive Work
+                    </h3>
+
+                    <p>
+                        Give recurring customer interactions and
+                        information-gathering tasks somewhere to go.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DASHERLAB -->
+        <section id="example" class="main">
+
+            <header class="major">
+
+                <h2>
+                    See It in Action
+                </h2>
+
+                <p>
+                    DasherLab is an example of a Digital Employee
+                    built around a real business workflow.
+                </p>
+
+            </header>
+
+
+            <div class="example-box box">
+
+                <h3>
+                    A customer needs a medical courier.
+                </h3>
+
+
+                <div class="flow-line">
+
+                    <span>
+                        Customer enters portal
+                    </span>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                    <span>
+                        Digital Employee guides request
+                    </span>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                    <span>
+                        Pickup information collected
+                    </span>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                    <span>
+                        Request organized
+                    </span>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                    <span>
+                        DasherLab receives request
+                    </span>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                    <span>
+                        Courier fulfills delivery
+                    </span>
+
+                </div>
+
+
+                <p>
+                    The customer doesn't have to figure out who to call,
+                    what information to provide, or how the process works.
+                </p>
+
+                <p>
+                    DasherLab receives an organized request instead of
+                    manually gathering the same information every time.
+                </p>
+
+                <p>
+                    <strong>
+                        The Digital Employee becomes part of the business process.
+                    </strong>
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- DIFFERENTIATOR -->
+        <section class="main special">
+
+            <header class="major">
+
+                <h2>
+                    Not Another Software Dashboard
+                </h2>
+
+            </header>
+
+
+            <div class="closing-message">
+
+                <p>
+                    Traditional software often asks your business
+                    to learn how the software works.
+                </p>
+
+                <p>
+                    <strong>
+                        EskoDSK takes the opposite approach.
+                    </strong>
+                </p>
+
+                <p>
+                    We start with the way your business already works
+                    and build a Digital Employee around the job you
+                    want handled.
+                </p>
+
+                <p>
+                    That could mean customer intake, quote requests,
+                    appointments, service coordination, lead generation,
+                    follow-up, information collection, or another
+                    repeatable process.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CTA -->
+        <section id="cta" class="main special">
+
+            <header class="major">
+
+                <h2>
+                    What Job Would You Give Your Digital Employee?
+                </h2>
+
+                <p>
+                    Start with the work that takes up too much of your time.
+                </p>
+
+                <p>
+                    Tell us what your business does, how customers currently
+                    interact with you, and where the process becomes difficult.
+                    We'll show you where a Digital Employee could fit.
+                </p>
+
+            </header>
+
+
+            <footer class="major">
+
+                <ul class="actions special">
+
+                    <li>
+                        <a href="book-demo.html" class="button primary">
+                            Book a Free Demo
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="generic.html" class="button">
+                            Explore EskoDSK
+                        </a>
+                    </li>
+
+                </ul>
+
+            </footer>
+
+        </section>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer id="footer">
+
+        <section>
+
+            <h2>
+                EskoDSK
+            </h2>
+
+            <p>
+                Digital Employees built around the real work
+                businesses need done.
+            </p>
+
+        </section>
+
+
+        <section>
+
+            <h2>
+                Contact Us
+            </h2>
+
+            <dl class="alt">
+
+                <dt>E-mail</dt>
+
+                <dd>
+                    <a href="mailto:hello@eskodsk.com">
+                        hello@eskodsk.com
+                    </a>
+                </dd>
+
+            </dl>
+
+        </section>
+
+
+        <p class="copyright">
+
+            &copy; 2026 EskoDSK.
+
+            Design:
+            <a href="https://html5up.net">
+                HTML5 UP
+            </a>.
+
+        </p>
+
+    </footer>
 
 </div>
 
 
-<!-- Footer -->
-<footer id="footer">
-    <section>
-        <h2>About EskoDSK</h2>
+<!-- SCRIPTS -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
 
-        <p>
-            EskoDSK builds Digital Employees and business technology designed to make
-            powerful tools easier for small businesses to use.
-        </p>
-
-        <p>
-            Our mission is simple: give entrepreneurs access to technology that feels
-            less like software and more like having another capable member of the team.
-        </p>
-
-        <p>
-            EskoDSK is building a growing ecosystem of Digital Employees and easy-to-use
-            business services that become more capable, more personalized, and more valuable
-            over time.
-        </p>
-    </section>						<section>
-							<h2>Contact Us</h2>
-							<dl class="alt">
-								<dt>E-mail</dt>
-								<dd>Hello@EskoDSk.com</dd>
-								
-								<dd>© 2026 EskoDSK AI. All Rights Reserved.</dd>
-								
-							</dl>
-						
-						</section>
-						<p class="copyright">&copy; Untitled. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-					</footer>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+</body>
 </html>

@@ -2,609 +2,701 @@
 <!--
 	Stellar by HTML5 UP
 	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+	Free for personal and commercial use under the CCA 3.0 license
 -->
 <html>
 	<head>
-		<title>Lean More | EskoDSK</title>
+		<title>Learn More | EskoDSK</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+
 		<style>
-			#content { line-height: 1.5; font-size: 1rem; font-weight: 500; }
-			#content p { margin: 0 0 1rem 0; font-size: 1rem; font-weight: 500; }
-			#content h2 { margin: 0 0 0.85rem 0; font-size: 2rem; font-weight: 700; }
-			#content h3 { margin: 0 0 0.85rem 0; font-size: 1.2rem; font-weight: 700; }
-			.feature-card h3 { font-size: 1.25rem; font-weight: 700; }
-			.feature-card p { font-size: 1rem; font-weight: 500; }
-			.video-caption { margin: 0.75rem 0 1.5rem; font-weight: 700; text-align: center; font-size: 1rem; }
-			.mobile-image { width: 82%; max-width: 100%; height: auto; margin: 0 auto 1rem auto; display: block; }
+			#content {
+				line-height: 1.5;
+				font-size: 1rem;
+				font-weight: 500;
+			}
+
+			#content p {
+				margin: 0 0 1rem 0;
+				font-size: 1rem;
+				font-weight: 500;
+			}
+
+			#content h2 {
+				margin: 0 0 0.85rem 0;
+				font-size: 2rem;
+				font-weight: 700;
+			}
+
+			#content h3 {
+				margin: 0 0 0.65rem 0;
+				font-size: 1.2rem;
+				font-weight: 700;
+			}
+
+			body,
+			.main,
+			.main p,
+			.main li,
+			.main h1,
+			.main h2,
+			.main h3,
+			.main h4,
+			.main h5,
+			.main h6,
+			.main strong,
+			.main span,
+			.feature-card,
+			.feature-card p,
+			.faq-item,
+			.workflow-box,
+			.mvp-box {
+				color: #1d3f7a;
+			}
+
+			#header,
+			#header p,
+			#header h1,
+			.main .video-caption,
+			.main .video-caption p {
+				color: #ffffff;
+			}
+
+			.feature-card h3 {
+				font-size: 1.25rem;
+				font-weight: 700;
+			}
+
+			.feature-card p {
+				font-size: 1rem;
+				font-weight: 500;
+			}
+
+			.video-caption {
+				margin: 0.75rem 0 1.5rem;
+				font-weight: 700;
+				text-align: center;
+				font-size: 1rem;
+			}
+
+			.mobile-image {
+				width: 82%;
+				max-width: 100%;
+				height: auto;
+				margin: 0 auto 1rem auto;
+				display: block;
+			}
+
+			.learn-section {
+				margin-bottom: 3rem;
+			}
+
+			.feature-grid {
+				display: grid;
+				grid-template-columns: repeat(2, 1fr);
+				gap: 1.25rem;
+				margin-top: 1.5rem;
+			}
+
+			.feature-card {
+				padding: 1.5rem;
+				border: 1px solid rgba(29, 63, 122, 0.15);
+				border-radius: 0.5rem;
+				background: rgba(29, 63, 122, 0.025);
+			}
+
+			.feature-card p {
+				margin-bottom: 0 !important;
+			}
+
+			.workflow-box {
+				margin: 1.5rem 0;
+				padding: 1.5rem;
+				border-left: 4px solid #1d3f7a;
+				background: rgba(29, 63, 122, 0.04);
+			}
+
+			.workflow-box strong {
+				color: #1d3f7a;
+			}
+
+			.mvp-box {
+				padding: 2rem;
+				margin-top: 1.5rem;
+				border-radius: 0.5rem;
+				background: rgba(29, 63, 122, 0.05);
+			}
+
+			.mvp-box ul {
+				margin-bottom: 0;
+			}
+
+			.faq-section {
+				margin-top: 3rem;
+			}
+
+			.faq-item {
+				margin-bottom: 1.75rem;
+			}
+
+			.faq-item p {
+				margin-bottom: 0 !important;
+			}
+
 			@media screen and (max-width: 736px) {
-				.video-caption { font-size: 1.05rem; }
-				.mobile-image { width: 97%; }
+				.video-caption {
+					font-size: 1.05rem;
+				}
+
+				.mobile-image {
+					width: 97%;
+				}
+
+				.feature-grid {
+					grid-template-columns: 1fr;
+				}
 			}
 		</style>
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<noscript>
+			<link rel="stylesheet" href="assets/css/noscript.css" />
+		</noscript>
 	</head>
+
 	<body class="is-preload">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header -->
-<header id="header">
-    <h1>Learn More</h1>
-    <p>Meet the Digital Employee built to make running your business easier.</p>
-</header>
-
-<!-- Videos -->
-<section class="main">
-    <div class="row gtr-50">
-        <div class="col-6">
-            <div style="margin-bottom: 1rem;">
-                <iframe width="100%" height="315" src="https://www.youtube.com/embed/wtSor9B0WUY" title="EskoDSK Product Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-            </div>
-            <p class="video-caption">EskoDSK | Digital Employee Product Demo</p>
-        </div>
-
-        <div class="col-6">
-            <div style="margin-bottom: 1rem;">
-                <iframe width="100%" height="315" src="https://www.youtube.com/embed/MHHJ5A2IJd0" title="The Future of EskoDSK | Avery" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-            </div>
-            <p class="video-caption">The Future of EskoDSK</p>
-        </div>
-    </div>
-</section>
-
-<!-- Content -->
-<section id="content" class="main box" style="background:#ffffff; color:#000000;">
-
-    <img class="mobile-image" src="images/image01.png" alt="EskoDSK Digital Employee" style="max-width:100%; height:auto; margin:0 auto 1rem auto; display:block;" />
-
-    <!-- INTRODUCTION -->
-
-    <section class="learn-section">
-
-        <h2>
-            A Digital Employee, Not Another Software System
-        </h2>
-
-        <p>
-            EskoDSK creates Digital Employees that help small businesses communicate
-            with customers, answer questions, organize requests, complete everyday
-            tasks, and provide support around the clock.
-        </p>
-
-        <p>
-            The goal is simple: <strong>make running a business easier.</strong>
-            Instead of forcing business owners to learn another complicated
-            software system, EskoDSK gives them a Digital Employee they can simply
-            interact with.
-        </p>
-
-        <p>
-            You don't need to become a software expert. You don't need to learn
-            complicated dashboards. You don't need to figure out which button does
-            what. Your Digital Employee is designed to understand your business
-            and help you get things done.
-        </p>
-
-    </section>
-
-
-    <!-- WHAT MAKES ESKODESK DIFFERENT -->
-
-    <section class="learn-section">
-
-        <h2>
-            Built for Business Owners, Not Software Experts
-        </h2>
-
-        <p>
-            One of the biggest problems with business technology is that the
-            technology itself becomes another job to learn.
-        </p>
-
-        <p>
-            EskoDSK is designed differently.
-        </p>
-
-        <p>
-            Your Digital Employee becomes the simple front door to your business
-            technology. Ask a question, request a task, find information, or ask
-            for help the same way you would ask another employee.
-        </p>
-
-        <div class="feature-grid">
-
-            <div class="feature-card">
-                <h3>Beginner Friendly</h3>
-                <p>
-                    Designed so business owners can start using it without learning
-                    complicated software or technical systems.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <h3>Simple to Use</h3>
-                <p>
-                    Communicate with your Digital Employee naturally instead of
-                    navigating through complicated menus and software.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <h3>Built Around Your Business</h3>
-                <p>
-                    Your Digital Employee learns your services, processes,
-                    frequently asked questions, and the way your business operates.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <h3>Always Available</h3>
-                <p>
-                    Your Digital Employee can support customers and assist with
-                    everyday business tasks around the clock.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <h3>Gets Better Over Time</h3>
-                <p>
-                    As your business grows and your Digital Employee gains more
-                    knowledge about your customers and operations, it becomes more
-                    useful and capable.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <h3>More Than One Job</h3>
-                <p>
-                    Your Digital Employee can connect to different business
-                    services and perform an expanding range of tasks.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- GROWING EMPLOYEE -->
-
-    <section class="learn-section">
-
-        <h2>
-            Your Digital Employee Grows With You
-        </h2>
-
-        <p>
-            EskoDSK is designed around a simple idea: <strong>your Digital Employee
-            should become more valuable over time.</strong>
-        </p>
-
-        <p>
-            When a business begins using EskoDSK, its Digital Employee starts with
-            the information and services provided by the business. Over time, it
-            can gain a deeper understanding of the business, its customers,
-            services, workflows, and common requests.
-        </p>
-
-        <p>
-            At the same time, the technology behind EskoDSK continues to improve.
-            As intelligent technology becomes more capable, those improvements can
-            make future generations of Digital Employees more useful as well.
-        </p>
-
-        <p>
-            The result is a system designed to <strong>grow instead of becoming
-            outdated.</strong>
-        </p>
-
-    </section>
-
-
-    <!-- SERVICE STOREFRONT -->
-
-    <section class="learn-section">
-
-        <h2>
-            A Growing Storefront of Business Services
-        </h2>
-
-        <p>
-            EskoDSK is also building a storefront of services that businesses can
-            add to their Digital Employee as they need them.
-        </p>
-
-        <p>
-            Instead of purchasing an entirely new software platform every time
-            your business needs a new capability, businesses will be able to add
-            services directly through their Digital Employee.
-        </p>
-
-        <p>
-            These services may include customer communication, lead capture,
-            scheduling, quoting, request management, follow-ups, administrative
-            tasks, business information, and other tools designed to make everyday
-            operations easier.
-        </p>
-
-        <p>
-            The storefront will become a core part of the EskoDSK platform and
-            will be incorporated into future EskoDSK software products.
-        </p>
-
-    </section>
-
-
-    <!-- INDUSTRIES -->
-
-    <section class="learn-section">
-
-        <h2>
-            Industries We Serve
-        </h2>
-
-        <p>
-            EskoDSK is designed to adapt to businesses across many industries.
-            Each Digital Employee is built around the specific services,
-            customers, workflows, and needs of the business it supports.
-        </p>
-
-        <div class="feature-grid">
-
-            <div class="feature-card">
-                <h3>Healthcare</h3>
-                <p>
-                    Help customers with questions, requests, scheduling,
-                    communication, and administrative workflows.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <h3>Medical Courier & Logistics</h3>
-                <p>
-                    Manage pickup requests, quotes, customer communication,
-                    scheduling, tracking information, and operational requests.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <h3>Property Management</h3>
-                <p>
-                    Help handle tenant questions, maintenance requests,
-                    communication, and everyday property operations.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <h3>Restaurants & Hospitality</h3>
-                <p>
-                    Support reservations, customer questions, service requests,
-                    and guest communication.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <h3>Service Businesses</h3>
-                <p>
-                    Help contractors and service providers capture leads,
-                    answer questions, schedule services, and manage requests.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <h3>Professional Services</h3>
-                <p>
-                    Support customer communication, information requests,
-                    scheduling, and administrative workflows.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- MVP / V2 -->
-
-    <section class="learn-section">
-
-        <h2>
-            Where EskoDSK Is Today
-        </h2>
-
-        <p>
-            EskoDSK has officially launched its MVP with the first implementation
-            of the Digital Employee platform through the <strong>DasherLab Client
-            Portal</strong>, built for a medical courier business.
-        </p>
-
-        <p>
-            The MVP demonstrates how a Digital Employee can become the primary
-            point of interaction between a small business and its customers.
-        </p>
-
-        <h3>MVP Capabilities</h3>
-
-        <ul>
-            <li>Customer login and secure account access</li>
-            <li>Customer dashboard</li>
-            <li>Pickup request workflow</li>
-            <li>Quote request workflow</li>
-            <li>Contact and dispatch requests</li>
-            <li>Customer-facing Digital Employee experience</li>
-            <li>Business-specific information and guidance</li>
-            <li>Mobile-friendly customer portal</li>
-            <li>Business-scoped customer data and access controls</li>
-        </ul>
+		<div id="wrapper">
+
+			<!-- Header -->
+			<header id="header">
+				<h1>Learn More</h1>
+				<p>
+					See how EskoDSK turns business processes into a Digital Employee.
+				</p>
+			</header>
+
+
+			<!-- Videos -->
+			<section class="main">
+				<div class="row gtr-50">
+
+					<div class="col-6">
+						<div style="margin-bottom: 1rem;">
+							<iframe
+								width="100%"
+								height="315"
+								src="https://www.youtube.com/embed/wtSor9B0WUY"
+								title="EskoDSK Product Demo"
+								frameborder="0"
+								allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+								allowfullscreen>
+							</iframe>
+						</div>
+
+						<p class="video-caption">
+							EskoDSK | Digital Employee Product Demo
+						</p>
+					</div>
+
+
+					<div class="col-6">
+						<div style="margin-bottom: 1rem;">
+							<iframe
+								width="100%"
+								height="315"
+								src="https://www.youtube.com/embed/MHHJ5A2IJd0"
+								title="The Future of EskoDSK | Avery"
+								frameborder="0"
+								allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+								allowfullscreen>
+							</iframe>
+						</div>
+
+						<p class="video-caption">
+							The Future of EskoDSK
+						</p>
+					</div>
+
+				</div>
+			</section>
+
+
+			<!-- Content -->
+			<section id="content" class="main box" style="background:#ffffff; color:#000000;">
+
+				<img
+					class="mobile-image"
+					src="images/image01.png"
+					alt="EskoDSK Digital Employee"
+					style="max-width:100%; height:auto; margin:0 auto 1rem auto; display:block;"
+				/>
+
+
+				<!-- INTRO -->
+				<section class="learn-section">
+
+					<h2>
+						EskoDSK Gives Your Business a Digital Employee
+					</h2>
+
+					<p>
+						EskoDSK is a platform for building Digital Employees around the
+						way a business actually operates.
+					</p>
+
+					<p>
+						Instead of giving your customers another complicated system to
+						figure out, a Digital Employee can become the front door to your
+						business — helping customers understand your services, submit
+						requests, provide information, and get connected to your team.
+					</p>
+
+					<p>
+						<strong>
+							The goal is simple: take repetitive work off your team's plate
+							while making the customer experience easier.
+						</strong>
+					</p>
+
+				</section>
+
+
+				<!-- WHAT IT DOES -->
+				<section class="learn-section">
+
+					<h2>
+						What Can a Digital Employee Do?
+					</h2>
+
+					<p>
+						The role is built around the job your business needs done.
+						Depending on the business, that can include:
+					</p>
+
+					<div class="feature-grid">
+
+						<div class="feature-card">
+							<h3>Customer Communication</h3>
+							<p>
+								Answer common questions, explain services, and help
+								customers figure out what to do next.
+							</p>
+						</div>
+
+						<div class="feature-card">
+							<h3>Customer Intake</h3>
+							<p>
+								Guide customers through a process and collect the
+								information your business needs.
+							</p>
+						</div>
+
+						<div class="feature-card">
+							<h3>Quotes & Requests</h3>
+							<p>
+								Collect the details needed for quotes, orders,
+								appointments, service requests, and inquiries.
+							</p>
+						</div>
+
+						<div class="feature-card">
+							<h3>Business Workflows</h3>
+							<p>
+								Turn repeatable business processes into structured
+								digital workflows.
+							</p>
+						</div>
+
+						<div class="feature-card">
+							<h3>Notifications & Handoffs</h3>
+							<p>
+								Organize completed information so your team knows what
+								needs attention and what happens next.
+							</p>
+						</div>
+
+						<div class="feature-card">
+							<h3>Business Information</h3>
+							<p>
+								Provide customers with the information they need without
+								requiring your team to answer the same questions repeatedly.
+							</p>
+						</div>
+
+					</div>
+
+				</section>
+
+
+				<!-- DASHERLAB -->
+				<section class="learn-section">
+
+					<h2>
+						See It in Action: DasherLab
+					</h2>
+
+					<p>
+						EskoDSK's first working implementation is the
+						<strong>DasherLab Client Portal</strong>, built around the
+						workflow of a medical courier business.
+					</p>
+
+					<div class="workflow-box">
+
+						<p>
+							<strong>Customer needs a courier</strong>
+							→ enters the portal
+						</p>
+
+						<p>
+							<strong>Digital Employee</strong>
+							→ guides the customer
+						</p>
+
+						<p>
+							<strong>Pickup or quote request</strong>
+							→ information is collected
+						</p>
+
+						<p>
+							<strong>DasherLab receives the request</strong>
+							→ human team takes over
+						</p>
+
+					</div>
+
+					<p>
+						The important part isn't the courier industry itself.
+						It is the workflow: EskoDSK takes a real business process and
+						builds a Digital Employee around it.
+					</p>
+
+				</section>
+
+
+				<!-- STORE FRONT -->
+				<section class="learn-section">
+
+					<h2>
+						EskoDSK Service Storefront
+					</h2>
+
+					<p>
+						EskoDSK is also developing a storefront where businesses can
+						access additional services for their Digital Employee.
+					</p>
+
+					<p>
+						The idea is to make expanding a Digital Employee more practical:
+						instead of starting over with a completely different system,
+						businesses can add capabilities that fit their needs.
+					</p>
+
+					<p>
+						The storefront is already being incorporated into the EskoDSK
+						platform through the DasherLab implementation.
+					</p>
+
+				</section>
+
+
+				<!-- INDUSTRIES -->
+				<section class="learn-section">
+
+					<h2>
+						Built Around the Business, Not the Industry
+					</h2>
+
+					<p>
+						EskoDSK is designed to adapt to different businesses because
+						the Digital Employee is built around the company's actual
+						workflow.
+					</p>
+
+					<div class="feature-grid">
+
+						<div class="feature-card">
+							<h3>Healthcare</h3>
+							<p>
+								Customer communication, intake, scheduling, and
+								administrative workflows.
+							</p>
+						</div>
+
+						<div class="feature-card">
+							<h3>Courier & Logistics</h3>
+							<p>
+								Pickup requests, quotes, customer communication,
+								and operational requests.
+							</p>
+						</div>
+
+						<div class="feature-card">
+							<h3>Property Management</h3>
+							<p>
+								Tenant questions, maintenance requests, and
+								property communication.
+							</p>
+						</div>
+
+						<div class="feature-card">
+							<h3>Restaurants & Hospitality</h3>
+							<p>
+								Guest questions, service requests, reservations,
+								and customer communication.
+							</p>
+						</div>
+
+						<div class="feature-card">
+							<h3>Service Businesses</h3>
+							<p>
+								Lead capture, customer questions, scheduling,
+								and service requests.
+							</p>
+						</div>
+
+						<div class="feature-card">
+							<h3>Professional Services</h3>
+							<p>
+								Information collection, customer communication,
+								scheduling, and administrative workflows.
+							</p>
+						</div>
+
+					</div>
+
+				</section>
+
+
+				<!-- CURRENT SCOPE -->
+				<section class="learn-section">
+
+					<h2>
+						Where EskoDSK Is Today
+					</h2>
+
+					<p>
+						EskoDSK has moved beyond the concept stage. The MVP is built and
+						operating through the DasherLab Client Portal, demonstrating how
+						a Digital Employee can work inside a real business environment.
+					</p>
+
+					<div class="mvp-box">
+
+						<h3>
+							Current Platform Capabilities
+						</h3>
+
+						<ul>
+							<li>Customer account access</li>
+							<li>Customer dashboard</li>
+							<li>Digital Employee interaction</li>
+							<li>Pickup request workflow</li>
+							<li>Quote request workflow</li>
+							<li>Contact and dispatch requests</li>
+							<li>Business-specific information and guidance</li>
+							<li>Mobile-friendly customer experience</li>
+							<li>Business owner dashboard</li>
+							<li>EskoDSK service storefront</li>
+						</ul>
+
+					</div>
 
-        <h3>V2 Vision</h3>
-
-        <p>
-            Version 2 will expand the Digital Employee from a customer-facing
-            employee into a broader business operating layer.
-        </p>
-
-        <ul>
-            <li>Expanded Digital Employee capabilities</li>
-            <li>Growing service storefront</li>
-            <li>Additional business services that can be activated easily</li>
-            <li>Deeper customer and business knowledge</li>
-            <li>More advanced workflow automation</li>
-            <li>Expanded business integrations</li>
-            <li>More customizable Digital Employee roles</li>
-            <li>Additional industry-specific capabilities</li>
-            <li>Improved personalization over time</li>
-        </ul>
+					<p style="margin-top:1.5rem;">
+						The next stage is about expanding the platform, improving the
+						workflows, adding more business capabilities, and making it
+						easier to deploy Digital Employees for additional businesses.
+					</p>
+
+				</section>
 
-    </section>
+
+				<!-- FAQ -->
+				<section class="faq-section">
 
+					<h2>
+						Frequently Asked Questions
+					</h2>
 
-    <!-- BETA / EARLY CLIENT -->
 
-    <section class="beta-section">
+					<div class="faq-item">
 
-        <h2>
-            Become an EskoDSK Business Partner
-        </h2>
+						<h3>
+							What is EskoDSK?
+						</h3>
 
-        <p>
-            EskoDSK is working with a limited number of businesses as the platform
-            continues to grow.
-        </p>
+						<p>
+							EskoDSK is a platform for building Digital Employees around
+							the actual work a business needs handled.
+						</p>
 
-        <div class="beta-content">
+					</div>
 
-            <h3>
-                Early Business Partner Benefits
-            </h3>
 
-            <ul>
-                <li>
-                    Early access to new Digital Employee capabilities
-                </li>
+					<div class="faq-item">
 
-                <li>
-                    A Digital Employee customized around your business
-                </li>
+						<h3>
+							Is a Digital Employee just a chatbot?
+						</h3>
 
-                <li>
-                    Direct communication with the EskoDSK development team
-                </li>
+						<p>
+							No. The purpose is to connect communication with useful
+							business workflows. A Digital Employee can guide customers,
+							collect information, organize requests, and connect the
+							result to the business process.
+						</p>
 
-                <li>
-                    The opportunity to influence future services and features
-                </li>
+					</div>
 
-                <li>
-                    Introductory pricing during the early stage of the platform
-                </li>
 
-            </ul>
+					<div class="faq-item">
 
-        </div>
+						<h3>
+							Can it be customized?
+						</h3>
 
-        <button class="primary-button" onclick="location.href='contact.html'">
-            Become a Business Partner
-        </button>
+						<p>
+							Yes. The Digital Employee is designed around the individual
+							business, including its services, information, customer
+							processes, and workflows.
+						</p>
 
-    </section>
+					</div>
 
 
-    <!-- FAQ -->
+					<div class="faq-item">
 
-    <section class="faq-section">
+						<h3>
+							Does it replace my employees?
+						</h3>
 
-        <h2>
-            Frequently Asked Questions
-        </h2>
+						<p>
+							EskoDSK is designed to handle repetitive interactions and
+							processes so human employees can focus on work that requires
+							human judgment, relationships, and decision-making.
+						</p>
 
+					</div>
 
-        <div class="faq-item">
 
-            <h3>
-                What is EskoDSK?
-            </h3>
+					<div class="faq-item">
 
-            <p>
-                EskoDSK creates Digital Employees that help small businesses
-                communicate with customers, answer questions, organize requests,
-                perform services, and handle everyday business tasks.
-            </p>
+						<h3>
+							What businesses can use EskoDSK?
+						</h3>
 
-        </div>
+						<p>
+							The platform is designed for businesses that have repeatable
+							customer interactions, information-gathering processes, or
+							other workflows that can be organized digitally.
+						</p>
 
+					</div>
 
-        <div class="faq-item">
 
-            <h3>
-                Is a Digital Employee just a chatbot?
-            </h3>
+					<div class="faq-item">
 
-            <p>
-                No. A chatbot primarily answers messages. A Digital Employee is
-                designed to understand your business, guide customers, access
-                business services, and complete useful tasks.
-            </p>
+						<h3>
+							What is available today?
+						</h3>
 
-        </div>
+						<p>
+							The current MVP is demonstrated through the DasherLab Client
+							Portal, including customer access, Digital Employee
+							interaction, pickup and quote workflows, dispatch contact,
+							and a business owner experience.
+						</p>
 
+					</div>
 
-        <div class="faq-item">
+				</section>
 
-            <h3>
-                Do I need to know how to use complicated software?
-            </h3>
 
-            <p>
-                No. Beginner friendliness is one of the core ideas behind EskoDSK.
-                Your Digital Employee is designed to make interacting with your
-                business technology feel as simple as communicating with another
-                employee.
-            </p>
+				<!-- CTA -->
+				<footer class="major">
 
-        </div>
+					<ul class="actions special">
 
+						<li>
+							<a href="book-demo.html" class="button primary">
+								Book Your Demo
+							</a>
+						</li>
 
-        <div class="faq-item">
+						<li>
+							<a href="index.html" class="button">
+								Back to EskoDSK
+							</a>
+						</li>
 
-            <h3>
-                Can my Digital Employee be customized?
-            </h3>
+					</ul>
 
-            <p>
-                Yes. Your Digital Employee can be built around your company's
-                services, information, processes, customers, and common questions.
-            </p>
+				</footer>
 
-        </div>
+			</section>
 
 
-        <div class="faq-item">
+			<!-- Footer -->
+			<footer id="footer">
 
-            <h3>
-                Does it replace my employees?
-            </h3>
+				<section>
 
-            <p>
-                The goal is not to replace the people who make your business
-                valuable. The Digital Employee is designed to handle repetitive
-                work and customer interactions so your human team can spend more
-                time on the work that requires people.
-            </p>
+					<h2>About EskoDSK</h2>
 
-        </div>
+					<p>
+						EskoDSK builds Digital Employees around the real work
+						businesses need done.
+					</p>
 
+					<p>
+						The platform is designed to make customer interactions,
+						information collection, and repeatable business workflows
+						simpler for small businesses.
+					</p>
 
-        <div class="faq-item">
+				</section>
 
-            <h3>
-                Does the Digital Employee get better over time?
-            </h3>
 
-            <p>
-                That's the vision behind EskoDSK. As your Digital Employee gains
-                more knowledge about your business and customers, and as the
-                technology powering the platform improves, the employee can become
-                increasingly useful and capable.
-            </p>
+				<section>
 
-        </div>
+					<h2>Contact Us</h2>
 
+					<dl class="alt">
 
-        <div class="faq-item">
+						<dt>Email</dt>
 
-            <h3>
-                What is the service storefront?
-            </h3>
+						<dd>
+							<a href="mailto:hello@eskodsk.com">
+								hello@eskodsk.com
+							</a>
+						</dd>
 
-            <p>
-                The EskoDSK service storefront is designed to let businesses add
-                new capabilities to their Digital Employee without having to
-                purchase and learn an entirely separate software system.
-            </p>
+					</dl>
 
-        </div>
+				</section>
 
 
-        <div class="faq-item">
+				<p class="copyright">
+					&copy; 2026 EskoDSK.
+					Design:
+					<a href="https://html5up.net">HTML5 UP</a>.
+				</p>
 
-            <h3>
-                What is available today?
-            </h3>
+			</footer>
 
-            <p>
-                The EskoDSK MVP is currently demonstrated through the DasherLab
-                Client Portal, where the Digital Employee experience supports
-                customer communication, pickup requests, quotes, contact requests,
-                and business-specific assistance.
-            </p>
+		</div>
 
-        </div>
 
-    </section>
+		<!-- Scripts -->
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/jquery.scrolly.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
 
-    <footer class="major">
-        <ul class="actions special">
-            <li>
-                <a href="book-demo.html" class="button primary">
-                    Book Your Demo
-                </a>
-            </li>
-        </ul>
-    </footer>
-
-</section>
-
-</div>
-
-<!-- Footer -->
-<footer id="footer">
-    <section>
-
-        <h2>About EskoDSK</h2>
-
-        <p>
-            EskoDSK builds Digital Employees that help small businesses
-            communicate with customers, complete everyday tasks, and operate
-            more efficiently.
-        </p>
-
-        <p>
-            Our mission is to make advanced business technology accessible to
-            entrepreneurs without requiring them to become technology experts.
-            EskoDSK is building a platform where a Digital Employee can grow
-            alongside a business and provide an expanding range of services
-            through one simple experience.
-        </p>
-
-    </section>
-</footer>                        <section>
-                            <h2>Contact Us</h2>
-                            <dl class="alt">
-                                <dt>Email</dt>
-                                <dd>Hello@EskoDSk.com</dd>
-                            </dl>
-                        </section>
-                        <ul class="actions special">
-                            <li><a href="index.html" class="button primary">Back to Home</a></li>
-                        </ul>
-                        <p class="copyright">&copy; 2026 EskoDSK AI. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-                    </footer>
-
-            </div>
-
-        <!-- Scripts -->
-            <script src="assets/js/jquery.min.js"></script>
-            <script src="assets/js/jquery.scrollex.min.js"></script>
-            <script src="assets/js/jquery.scrolly.min.js"></script>
-            <script src="assets/js/browser.min.js"></script>
-            <script src="assets/js/breakpoints.min.js"></script>
-            <script src="assets/js/util.js"></script>
-            <script src="assets/js/main.js"></script>
-
-    </body>
+	</body>
 </html>
