@@ -97,6 +97,78 @@
             margin-bottom: 1.5rem;
         }
 
+        .portal-figure {
+            margin-top: 1rem;
+        }
+
+        .portal-image-link {
+            display: block;
+            cursor: pointer;
+        }
+
+        .portal-caption {
+            margin-top: 0.85rem;
+            font-weight: 700;
+            color: #1d3f7a;
+            text-align: center;
+        }
+
+        .portal-modal {
+            position: fixed;
+            inset: 0;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: rgba(10, 16, 26, 0.8);
+            padding: 2rem;
+            z-index: 10000;
+        }
+
+        .portal-modal.is-open {
+            display: flex;
+        }
+
+        .portal-modal-content {
+            position: relative;
+            max-width: min(1200px, 90vw);
+            max-height: 90vh;
+            background: #fff;
+            border-radius: 0.75rem;
+            padding: 1rem;
+            box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.35);
+        }
+
+        .portal-modal-content img {
+            display: block;
+            max-width: 100%;
+            max-height: 80vh;
+            width: auto;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        .portal-modal-close {
+            position: absolute;
+            top: 0.5rem;
+            right: 0.75rem;
+            border: 0;
+            background: rgba(29, 63, 122, 0.08);
+            color: #1d3f7a;
+            font-size: 1.2rem;
+            line-height: 1;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .portal-modal-caption {
+            margin-top: 0.75rem;
+            text-align: center;
+            color: #1d3f7a;
+            font-weight: 700;
+        }
+
         .service-list {
             text-align: left;
         }
@@ -492,11 +564,16 @@
                     their requests before your team takes over.
                 </p>
 
-                <img
-                    src="images/main.png"
-                    alt="EskoDSK client portal and service workflow"
-                    style="max-width:100%; height:auto; display:block; margin:0 auto;"
-                />
+                <div class="portal-figure">
+                    <a href="#" class="portal-image-link" aria-label="Open portal example in full size">
+                        <img
+                            src="images/main.png"
+                            alt="EskoDSK client portal and service workflow"
+                            style="max-width:100%; height:auto; display:block; margin:0 auto;"
+                        />
+                    </a>
+                    <p class="portal-caption">Click the image to expand the client portal example.</p>
+                </div>
 
             </div>
 
@@ -867,6 +944,66 @@
 <script src="assets/js/breakpoints.min.js"></script>
 <script src="assets/js/util.js"></script>
 <script src="assets/js/main.js"></script>
+
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var trigger = document.querySelector('.portal-image-link');
+        if (!trigger) return;
+
+        var modal = document.createElement('div');
+        modal.className = 'portal-modal';
+        modal.setAttribute('aria-hidden', 'true');
+
+        var content = document.createElement('div');
+        content.className = 'portal-modal-content';
+
+        var closeButton = document.createElement('button');
+        closeButton.type = 'button';
+        closeButton.className = 'portal-modal-close';
+        closeButton.setAttribute('aria-label', 'Close image');
+        closeButton.textContent = 'x';
+
+        var modalImage = document.createElement('img');
+        modalImage.src = 'images/main.png';
+        modalImage.alt = 'EskoDSK client portal and service workflow';
+
+        var modalCaption = document.createElement('p');
+        modalCaption.className = 'portal-modal-caption';
+        modalCaption.textContent = 'This client portal acts as your Digital Employee front desk.';
+
+        content.appendChild(closeButton);
+        content.appendChild(modalImage);
+        content.appendChild(modalCaption);
+        modal.appendChild(content);
+        document.body.appendChild(modal);
+
+        trigger.addEventListener('click', function (event) {
+            event.preventDefault();
+            modal.classList.add('is-open');
+            modal.setAttribute('aria-hidden', 'false');
+        });
+
+        closeButton.addEventListener('click', function () {
+            modal.classList.remove('is-open');
+            modal.setAttribute('aria-hidden', 'true');
+        });
+
+        modal.addEventListener('click', function (event) {
+            if (event.target === modal) {
+                modal.classList.remove('is-open');
+                modal.setAttribute('aria-hidden', 'true');
+            }
+        });
+
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && modal.classList.contains('is-open')) {
+                modal.classList.remove('is-open');
+                modal.setAttribute('aria-hidden', 'true');
+            }
+        });
+    });
+</script>
 
 </body>
 </html>
