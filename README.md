@@ -20,6 +20,16 @@ Hosted on GitHub Pages from the `main` branch (custom domain in `CNAME`).
 
 The header and footer are repeated in every page. If you change them, change them in every page.
 
+## Interactive demos
+
+The **Try an Interactive Demo** buttons and the footer's **Interactive demos** link go to `https://demo.eskodsk.com/`
+(the demo center) and `https://demo.eskodsk.com/medical-courier/` (the Northstar demo). The demos are hosted by
+Cloudflare Pages, not here: they're built from the private portal repository (`demo/build-center.mjs`). The
+subdomain needs one DNS record at Wix, `demo` CNAME to the Cloudflare Pages address. This site's hosting, its
+`CNAME` file and the email records don't change.
+
+Publish this branch only after demo.eskodsk.com answers, so the buttons never lead to a missing page.
+
 ## Preview locally
 
 ```bash
