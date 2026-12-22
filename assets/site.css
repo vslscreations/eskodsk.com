@@ -390,3 +390,16 @@ section { position: relative; }
   .grid-cards .card .icon-tile { grid-row: span 2; margin-bottom: 0; }
   .grid-cards .card h3 { align-self: end; }
 }
+
+/* Smart Portals */
+.rrr-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .rrr-cards { grid-template-columns: 1fr; } }
+.status-note { background: var(--surface-2, #f2f6f9); border-radius: 12px; padding: 12px 14px; margin: 18px 0 0; }
+.product-card .media-phone { justify-content: center; }
+.product-card .media-phone .device-phone { width: min(260px, 70%); }
+.smart-portals-home .product-mini { display: flex; flex-direction: column; }
+.smart-portals-home .product-mini .actions { margin-top: auto; padding-top: 18px; }
+.grid-cards .card.plain, .grid-cards .card.product-mini { display: block; }
+.card.plain .tag, .card.product-mini .tag { margin-bottom: 12px; }
+.product-card .media { flex-direction: column; justify-content: center; gap: 12px; }
+.demo-label { margin: 0; font-size: .78rem; font-weight: 600; letter-spacing: .02em; color: #cfe3ea; text-align: center; }

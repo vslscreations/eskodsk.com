@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Request a Demo | EskoDSK</title>
-  <meta name="description" content="Request a demonstration of the EskoDSK Medical Courier Management Platform or discuss custom software for your business. Email hello@eskodsk.com.">
+  <meta name="description" content="Request a demonstration of the EskoDSK Medical Courier Smart Portal or discuss custom software for your business. Email hello@eskodsk.com.">
   <link rel="canonical" href="https://eskodsk.com/contact/">
   <meta name="theme-color" content="#061525">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EskoDSK">
   <meta property="og:title" content="Request a Demo — EskoDSK">
-  <meta property="og:description" content="Request a demonstration of the EskoDSK Medical Courier Management Platform or discuss custom software for your business. Email hello@eskodsk.com.">
+  <meta property="og:description" content="Request a demonstration of the EskoDSK Medical Courier Smart Portal or discuss custom software for your business. Email hello@eskodsk.com.">
   <meta property="og:url" content="https://eskodsk.com/contact/">
   <meta property="og:image" content="https://eskodsk.com/images/og/eskodsk-og.jpg">
   <meta property="og:image:width" content="1200">
@@ -51,7 +51,7 @@
       <div class="reveal">
         <span class="eyebrow">Contact</span>
         <h1 style="font-size: clamp(2.2rem, 4.6vw, 3.4rem);">Request a <span class="hl">Demo.</span></h1>
-        <p class="lead">Schedule a guided demonstration of the Medical Courier Management Platform, or tell us about the software your business needs.</p>
+        <p class="lead">Schedule a guided demonstration of the EskoDSK Medical Courier Smart Portal, or tell us about the software your business needs.</p>
         <ul class="contact-points">
           <li><svg aria-hidden="true"><use href="/assets/icons.svg#mail"/></svg><div><strong>Email</strong><a href="mailto:hello@eskodsk.com">hello@eskodsk.com</a></div></li>
           <li><svg aria-hidden="true"><use href="/assets/icons.svg#calendar"/></svg><div><strong>What to expect</strong>We reply by email to arrange a time, then walk you through the client portal and owner workspace using a fictional demonstration company.</div></li>
@@ -75,6 +75,7 @@
                         <option>Medical courier</option>
                         <option>Courier or delivery service</option>
                         <option>Healthcare provider or laboratory</option>
+                        <option value="Car dealership or automotive sales">Car dealership or automotive sales</option>
                         <option>Other business</option>
                       </select>
                     </div>
@@ -105,7 +106,8 @@
       <div>
         <h4>Software</h4>
         <ul>
-          <li><a href="/software/medical-courier/">Medical Courier Platform</a></li>
+          <li><a href="/software/medical-courier/">Medical Courier Smart Portal</a></li>
+          <li><a href="/software/car-salesman/">Car Salesman Smart Portal</a></li>
           <li><a href="/software/">All software</a></li>
           <li><a href="https://demo.eskodsk.com/">Interactive demos</a></li>
         </ul>
@@ -127,5 +129,16 @@
 </footer>
 
 <script src="/assets/site.js" defer></script>
+<script>
+  // "Request Private Test Access" links arrive with ?interest=car-salesman-pilot: preselect and label the request.
+  (function () {
+    if (new URLSearchParams(location.search).get('interest') !== 'car-salesman-pilot') return;
+    var f = document.querySelector('form[data-demo-form]'); if (!f) return;
+    var t = f.querySelector('select[name="business_type"]'); if (t) t.value = 'Car dealership or automotive sales';
+    var s = f.querySelector('input[name="_subject"]'); if (s) s.value = 'Car Salesman Smart Portal private pilot request';
+    var m = f.querySelector('textarea[name="message"]'); if (m && !m.value) m.placeholder = 'Tell us where you sell (dealership and city), roughly how many leads you get by email each week, and the Gmail address you would connect.';
+    var h = document.querySelector('main h1'); if (h) h.insertAdjacentHTML('afterend', '<p class="lead">Requesting private test access to the Car Salesman Smart Portal. Pilot spots are limited; we will reply by email.</p>');
+  })();
+</script>
 </body>
 </html>

@@ -9,7 +9,7 @@ Hosted on GitHub Pages from the `main` branch (custom domain in `CNAME`).
 | --- | --- |
 | `index.html` | Home |
 | `software/index.html` | Software (product list — add future products as another `product-card`) |
-| `software/medical-courier/index.html` | Medical Courier Management Platform |
+| `software/medical-courier/index.html` | EskoDSK Medical Courier Smart Portal |
 | `about/index.html` | About |
 | `contact/index.html` | Request a Demo |
 | `404.html` | Not found |
